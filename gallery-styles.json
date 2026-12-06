@@ -1,0 +1,14 @@
+[
+  {
+    "id": "g-style-1",
+    "title": "Gallery Style 1",
+    "image": "/style-1.jpg",
+    "prompt": "Yahan Gallery Style 1 ka apna secret prompt likhein..."
+  },
+  {
+    "id": "g-style-2",
+    "title": "Gallery Style 2",
+    "image": "/style-2.jpg",
+    "prompt": "Yahan Gallery Style 2 ka apna secret prompt likhein..."
+  }
+]
